@@ -1,0 +1,5 @@
+matplotlib=3.11.2
+matplotlib-inline=0.2.2
+numpy=2.5.5
+opencv-python=5.1.0.95
+tensorflow=2.22.0
